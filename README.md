@@ -12,3 +12,19 @@ I will prepare and add more verbs and useful features in the future as my knowle
 
 ![Most Common French Verbs Mindmap by Eylul](https://github.com/eylulucar/French/assets/47148095/72d97a90-5ddf-4979-be50-9c79ad893dd3)
 
+
+## Version 2.0 — conjugueur de l’indicatif
+
+Avec Python 3.8 ou ultérieur, sans installation de bibliothèque :
+
+```sh
+python3 Verb_Conjugator_for_French.py --list
+python3 Verb_Conjugator_for_French.py aller finir
+python3 Verb_Conjugator_for_French.py manger --temps imparfait
+python3 Verb_Conjugator_for_French.py --all --temps futur --output futur.txt
+python3 -m unittest -v
+```
+
+Sans argument, le programme demande un infinitif. Le répertoire est volontairement limité aux verbes étudiés. Un verbe inconnu produit un message explicite. L’export crée un nouveau fichier et protège les fichiers existants.
+
+**Une idée pour réviser.** Pour le présent, compare *je finis* et *nous finissons* ; pour l’imparfait, observe *je mangeais* et *nous mangions*. Au futur simple, mémorise le radical irrégulier avec le verbe : *aller → ir- → tu iras*. Le verbe impersonnel *falloir* s’emploie ici uniquement avec *il*.
